@@ -1,0 +1,18 @@
+{
+ "rows": 4850,
+ "tp": 540,
+ "fp": 195,
+ "tn": 2659,
+ "fn": 1456,
+ "missing": 0,
+ "accuracy": 0.6595876288659794,
+ "recall": 0.27054108216432865,
+ "precision": 0.7346938775510204,
+ "score": 0.7170518073707796,
+ "dates": 97,
+ "first_date": "20260304",
+ "last_date": "20261030",
+ "problems": [],
+ "min_precision": 0.6,
+ "passed": true
+}
